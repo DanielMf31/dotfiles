@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Widget</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <div id="opts"></div>
+  <div id="bar">
+    <select id="sceneSel" title="Elegir simulacion"></select>
+    <select id="subSel" title="Modo del brazo"></select>
+    <button id="reset" title="Reiniciar el widget actual">Reset</button>
+    <div class="ctl" id="ctl-speed"><span>Velocidad</span><input id="speed" type="range" min="1" max="500" value="100"><span id="sv">x1.0</span></div>
+    <button id="optsBtn" title="Opciones de esta escena">Opciones</button>
+    <span class="hint">arrastra · rueda zoom · doble clic centra</span>
+  </div>
+  <script src="js/utils.js"></script>
+  <script src="js/scenes/solar.js"></script>
+  <script src="js/scenes/blackhole.js"></script>
+  <script src="js/scenes/pulsar.js"></script>
+  <script src="js/scenes/maze.js"></script>
+  <script src="js/scenes/ecg.js"></script>
+  <script src="js/scenes/pendulum.js"></script>
+  <script src="js/scenes/nbody.js"></script>
+  <script src="js/scenes/gameoflife.js"></script>
+  <script src="js/scenes/periodic.js"></script>
+  <script src="js/scenes/boids.js"></script>
+  <script src="js/scenes/cloth.js"></script>
+  <script src="js/scenes/fluid.js"></script>
+  <script src="js/scenes/waves.js"></script>
+  <script src="js/scenes/gas.js"></script>
+  <script src="js/scenes/newton.js"></script>
+  <script src="js/scenes/magnet.js"></script>
+  <script src="js/scenes/optics.js"></script>
+  <script src="js/scenes/string.js"></script>
+  <script src="js/scenes/projectile.js"></script>
+  <script src="js/scenes/slingshot.js"></script>
+  <script src="js/scenes/lorenz.js"></script>
+  <script src="js/scenes/lissajous.js"></script>
+  <script src="js/scenes/langton.js"></script>
+  <script src="js/scenes/reaction.js"></script>
+  <script src="js/scenes/julia.js"></script>
+  <script src="js/scenes/chaosgame.js"></script>
+  <script src="js/scenes/logistic.js"></script>
+  <script src="js/scenes/magpendulum.js"></script>
+  <script src="js/scenes/predprey.js"></script>
+  <script src="js/scenes/antcolony.js"></script>
+  <script src="js/scenes/lsystem.js"></script>
+  <script src="js/scenes/physarum.js"></script>
+  <script src="js/scenes/sir.js"></script>
+  <script src="js/scenes/fishschool.js"></script>
+  <script src="js/scenes/dla.js"></script>
+  <script src="js/scenes/diffusion.js"></script>
+  <script src="js/scenes/selfassembly.js"></script>
+  <script src="js/scenes/sorting.js"></script>
+  <script src="js/scenes/astar.js"></script>
+  <script src="js/scenes/quadtree.js"></script>
+  <script src="js/scenes/pidtank.js"></script>
+  <script src="js/scenes/pidbalance.js"></script>
+  <script src="js/scenes/heateq.js"></script>
+  <script src="js/scenes/waveeq.js"></script>
+  <script src="js/scenes/epicycles.js"></script>
+  <script src="js/scenes/fourierseries.js"></script>
+  <script src="js/scenes/robotcore.js"></script>
+  <script src="js/scenes/robotmode-huevera.js"></script>
+  <script src="js/scenes/robotmode-cintas.js"></script>
+  <script src="js/scenes/robotmode-paletizado.js"></script>
+  <script src="js/scenes/robotmode-sorting.js"></script>
+  <script src="js/scenes/robotmode-plotter.js"></script>
+  <script src="js/scenes/robotmode-soldadura.js"></script>
+  <script src="js/scenes/robotmode-hanoi.js"></script>
+  <script src="js/scenes/robotmode-jog.js"></script>
+  <script src="js/scenes/robotmode-lanzar.js"></script>
+  <script src="js/scenes/robotmode-pid.js"></script>
+  <script src="js/scenes/vinilo.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
