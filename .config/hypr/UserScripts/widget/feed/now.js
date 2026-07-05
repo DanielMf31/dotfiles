@@ -1,1 +1,1 @@
-window.__VINYL = {"ts": 1782323358040, "status": "Playing", "title": "Why SpaceX’s $1.8T IPO Will Create New Millionaires in Texas | WSJ", "artist": "The Wall Street Journal", "album": "", "position": 65.815003, "length": 530.561, "art": "feed/art.jpg", "hasLyrics": false, "lyrics": []};
+window.__VINYL = {"ts": 1783287687407, "status": "Playing", "title": "Ucaster.eu - Channel: gvfLLsdfhgdfghL", "artist": "", "album": "", "position": 5483.790848, "length": 5511.568, "art": "feed/art.jpg", "hasLyrics": false, "lyrics": []};
